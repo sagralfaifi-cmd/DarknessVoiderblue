@@ -1,0 +1,74 @@
+{
+  "name": "VoidLintBlue",
+  "description": "Deep void black Discord theme with gray UI and bright blue accents",
+  "version": "1",
+  "authors": [
+    {
+      "name": "Sagr",
+      "id": "custom"
+    }
+  ],
+  "semanticColors": {
+    "CHAT_BACKGROUND": ["#000000"],
+    "BACKGROUND_PRIMARY": ["#000000"],
+    "BACKGROUND_SECONDARY": ["#2b2d31"],
+    "BACKGROUND_SECONDARY_ALT": ["#2b2d31"],
+    "BACKGROUND_TERTIARY": ["#1e1f22"],
+    "BACKGROUND_FLOATING": ["#111214"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#000000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#2b2d31"],
+
+    "BACKGROUND_MESSAGE_HOVER": ["#32343a"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#3a3c42"],
+    "BACKGROUND_MODIFIER_HOVER": ["#35373c"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#5ac8ff33"],
+
+    "CHANNELTEXTAREA_BACKGROUND": ["#1e1f22"],
+
+    "HEADER_PRIMARY": ["#ffffff"],
+    "HEADER_SECONDARY": ["#b5bac1"],
+
+    "TEXT_NORMAL": ["#ffffff"],
+    "TEXT_PRIMARY": ["#ffffff"],
+    "TEXT_SECONDARY": ["#b5bac1"],
+    "TEXT_MUTED": ["#8e9297"],
+    "TEXT_LINK": ["#5ac8ff"],
+
+    "CHANNEL_ICON": ["#b5bac1"],
+
+    "INTERACTIVE_NORMAL": ["#5ac8ff"],
+    "INTERACTIVE_HOVER": ["#8edfff"],
+    "INTERACTIVE_ACTIVE": ["#ffffff"],
+    "INTERACTIVE_MUTED": ["#6d6f75"],
+
+    "MENTION_BACKGROUND": ["#5ac8ff33"],
+    "MENTION_FOREGROUND": ["#cfeeff"],
+
+    "STATUS_DANGER": ["#ed4245"],
+    "STATUS_DANGER_BACKGROUND": ["#ed4245"],
+    "STATUS_DANGER_TEXT": ["#ffffff"],
+
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": ["#2b2d31"],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": ["#404249"],
+
+    "REDESIGN_CHANNEL_NAME_TEXT": ["#ffffff"],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": ["#949ba4"]
+  },
+  "rawColors": {
+    "BRAND_500": "#5ac8ff",
+    "PRIMARY_100": "#ffffff",
+    "PRIMARY_200": "#b5bac1",
+    "PRIMARY_300": "#8e9297",
+    "PRIMARY_400": "#5ac8ff",
+    "PRIMARY_500": "#5ac8ff",
+    "PRIMARY_600": "#3fa7db",
+    "PRIMARY_700": "#1f4c66",
+    "BLACK_500": "#000000b2"
+  },
+  "background": {
+    "blur": 0.1,
+    "url": "https://wallpaperaccess.com/full/317501.jpg",
+    "OPACITY": 0.2
+  },
+  "spec": 2
+}
